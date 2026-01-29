@@ -1,0 +1,26 @@
+I personally completed this assignment on an Intel Ubuntu VM
+
+To run each program, enter the respective folder (PathFinding, PathFollowing), then:
+
+make
+./main
+make clean
+
+PathFinding:
+    To demonstrate Dijkstra's, A*, and Heuristics enter the PathFinding folder, in main.cpp the algorithm, heuristic type, and graph can be set as flags.
+    Alternatively they can be typed in the command line as shown in the comments below.
+
+    For the small US graph, Start and Goal States can only be manually changed in main.
+    For the large generated graph, the number of vertices and edges for the cluster heuristic can only be manually change in main.
+    (neither of the above need to be changed outside of testing purposes)
+
+    To run Dijkstra's algorithm on either graph (2nd flag is for heuristics so just set to none)
+    ./main dijkstra none US
+    ./main dijkstra none large
+
+    To run A* with the small US graph (admissible is euclidian and inadmissible is a scale version)
+    ./main astar admissible US
+    ./main astar inadmissible US
+
+    To run A* with the large graph (has to use cluster heuristic)
+    ./main astar cluster large
